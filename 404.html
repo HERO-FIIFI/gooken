@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | GoKeenn LTD</title>
+    <meta name="description" content="The page you're looking for doesn't exist. Return to the GoKeenn LTD homepage.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,0 100,50 50,100 0,50' fill='%23001f3f'/%3E%3Ctext x='50' y='67' font-size='52' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#001f3f',
+                            blue: '#003366',
+                            red: '#dc2626',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .geometric-shape {
+            clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+        }
+    </style>
+</head>
+<body class="antialiased bg-white text-gray-800 min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white border-b-2 border-brand-navy">
+        <div class="max-w-5xl mx-auto px-6 py-5 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div style="background:#001f3f;border:2px solid #dc2626;clip-path:polygon(50% 0%,100% 50%,50% 100%,0% 50%)" class="w-10 h-10 flex items-center justify-center font-bold text-white text-xl">G</div>
+                <div class="flex flex-col">
+                    <span class="font-display font-bold text-xl text-brand-navy">GoKeenn</span>
+                    <span class="text-xs text-brand-red -mt-1 font-bold">LTD</span>
+                </div>
+            </a>
+        </div>
+    </nav>
+
+    <!-- 404 Content -->
+    <main class="flex-1 flex items-center justify-center px-6 py-20">
+        <div class="text-center max-w-lg">
+            <!-- Big 404 with brand styling -->
+            <div class="relative inline-block mb-8">
+                <div class="w-24 h-24 bg-brand-navy geometric-shape flex items-center justify-center mx-auto mb-6">
+                    <span class="text-white font-display font-bold text-3xl">!</span>
+                </div>
+                <h1 class="font-display font-bold text-8xl md:text-9xl" style="background:linear-gradient(135deg,#001f3f,#dc2626);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">404</h1>
+            </div>
+
+            <h2 class="font-display font-bold text-2xl md:text-3xl text-brand-navy mb-4">
+                Page Not Found
+            </h2>
+            <p class="text-gray-600 text-lg mb-10 leading-relaxed">
+                The page you're looking for doesn't exist or has been moved. Let's get you back on track.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="index.html"
+                   class="px-8 py-4 bg-brand-red text-white rounded-full font-bold text-base hover:bg-red-700 transition-all hover:-translate-y-1 border-2 border-brand-navy shadow-lg inline-block">
+                    Back to Home
+                </a>
+                <a href="index.html#contact"
+                   class="px-8 py-4 bg-white text-brand-navy border-2 border-brand-navy rounded-full font-bold text-base hover:bg-brand-navy hover:text-white transition-all hover:-translate-y-1 inline-block">
+                    Contact Us
+                </a>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="mt-14 pt-10 border-t-2 border-gray-100">
+                <p class="text-sm text-gray-500 mb-4 font-medium uppercase tracking-wider">Or explore these sections</p>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="index.html#about" class="text-sm px-4 py-2 border-2 border-brand-navy text-brand-navy rounded-full hover:bg-brand-navy hover:text-white transition-colors font-medium">About</a>
+                    <a href="index.html#services" class="text-sm px-4 py-2 border-2 border-brand-navy text-brand-navy rounded-full hover:bg-brand-navy hover:text-white transition-colors font-medium">Services</a>
+                    <a href="index.html#partners" class="text-sm px-4 py-2 border-2 border-brand-navy text-brand-navy rounded-full hover:bg-brand-navy hover:text-white transition-colors font-medium">Partners</a>
+                    <a href="index.html#contact" class="text-sm px-4 py-2 border-2 border-brand-red text-brand-red rounded-full hover:bg-brand-red hover:text-white transition-colors font-medium">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-white py-8">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-400">
+            <p>&copy; 2025 GoKeenn LTD. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="privacy-policy.html" class="hover:text-brand-red transition-colors">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-brand-red transition-colors">Terms of Service</a>
+                <a href="cookie-policy.html" class="hover:text-brand-red transition-colors">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

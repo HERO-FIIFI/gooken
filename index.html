@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoKeenn LTD | Innovating IT & Software Solutions</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="GoKeenn LTD is a premier IT solutions provider in Ghana delivering IT sales & rental, infrastructure deployment, cybersecurity, software deployment, and networking solutions for businesses.">
+    <meta name="keywords" content="IT solutions Ghana, IT infrastructure, cybersecurity, software deployment, networking, IT consultancy, computer sales Ghana, HPE, Cisco, Microsoft, Dell">
+    <meta name="author" content="GoKeenn LTD">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gokeennltd.com/">
+    <meta property="og:title" content="GoKeenn LTD | Innovating IT & Software Solutions">
+    <meta property="og:description" content="Premier IT solutions provider delivering cutting-edge IT infrastructure, cybersecurity, and software solutions for modern businesses in Ghana and beyond.">
+    <meta property="og:image" content="https://gokeennltd.com/og-image.jpg">
+    <meta property="og:site_name" content="GoKeenn LTD">
+    <meta property="og:locale" content="en_GH">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GoKeenn LTD | Innovating IT & Software Solutions">
+    <meta name="twitter:description" content="Premier IT solutions provider delivering cutting-edge IT infrastructure, cybersecurity, and software solutions.">
+    <meta name="twitter:image" content="https://gokeennltd.com/og-image.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://gokeennltd.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,0 100,50 50,100 0,50' fill='%23001f3f'/%3E%3Ctext x='50' y='67' font-size='52' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,0 100,50 50,100 0,50' fill='%23001f3f'/%3E%3Ctext x='50' y='67' font-size='52' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Icons & Animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            white: '#ffffff',
+                            navy: '#001f3f',      // Dark Navy Blue
+                            blue: '#003366',       // Dark Blue
+                            red: '#dc2626',        // Red
+                            black: '#000000',      // Black
+                            light: '#f8fafc',
+                            gray: '#e5e7eb'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    animation: {
+                        'scroll': 'scroll 30s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-red': 'pulse-red 2s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        scroll: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        'pulse-red': {
+                            '0%, 100%': { opacity: 1 },
+                            '50%': { opacity: 0.5 },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        /* Modern Gradient Text */
+        .text-gradient {
+            background: linear-gradient(135deg, #001f3f 0%, #003366 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-red {
+            background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Bento Grid Card Style */
+        .bento-card {
+            background: #ffffff;
+            border: 2px solid #001f3f;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .bento-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -10px rgba(0, 31, 63, 0.2);
+            border-color: #dc2626;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #003366; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #001f3f; }
+
+        /* Navigation */
+        .nav-solid {
+            background: #ffffff;
+            border-bottom: 2px solid #001f3f;
+        }
+        
+        /* Brand Logo Style */
+        .brand-logo {
+            background: #001f3f;
+            color: #ffffff;
+            font-weight: bold;
+            border: 2px solid #dc2626;
+        }
+        
+        .brand-logo-red {
+            background: #dc2626;
+            color: #ffffff;
+            font-weight: bold;
+            border: 2px solid #001f3f;
+        }
+        
+        /* Geometric Shapes */
+        .geometric-shape {
+            clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+        }
+        
+        .geometric-shape-2 {
+            clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+        }
+        
+        .geometric-shape-3 {
+            clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+        }
+        
+        /* Section Headers */
+        .section-header {
+            position: relative;
+            display: inline-block;
+        }
+        .section-header::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: #dc2626;
+            border-radius: 2px;
+        }
+        
+        /* Partner Logo Grid */
+        .partner-logo {
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s ease;
+        }
+        .partner-logo:hover {
+            filter: grayscale(0);
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        
+        /* Image Hover Effects */
+        .img-hover {
+            transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .img-hover:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Year Badge */
+        .year-badge {
+            background: #001f3f;
+            color: #ffffff;
+            font-weight: bold;
+            letter-spacing: 2px;
+            border: 2px solid #dc2626;
+        }
+        
+        /* Red Accent Box */
+        .red-accent {
+            background: #dc2626;
+            color: #ffffff;
+            border: 2px solid #001f3f;
+        }
+        
+        /* Navy Blue Box */
+        .navy-box {
+            background: #001f3f;
+            color: #ffffff;
+            border: 2px solid #dc2626;
+        }
+        
+        /* Service Icon Container */
+        .service-icon {
+            background: #ffffff;
+            border: 2px solid #001f3f;
+            color: #001f3f;
+            transition: all 0.3s ease;
+        }
+        
+        .service-icon:hover {
+            background: #dc2626;
+            border-color: #dc2626;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 nav-solid transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 brand-logo geometric-shape flex items-center justify-center font-display text-2xl">G</div>
+                    <div class="flex flex-col">
+                        <span class="font-display font-bold text-2xl tracking-tight text-brand-navy">GoKeenn</span>
+                        <span class="text-xs text-brand-red -mt-1 font-bold">LTD</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-medium text-brand-black hover:text-brand-red transition-colors">About</a>
+                    <a href="#services" class="text-sm font-medium text-brand-black hover:text-brand-red transition-colors">Services</a>
+                    <a href="https://seamsoftlabs.com" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-brand-black hover:text-brand-red transition-colors">Solutions</a>
+                    <a href="#partners" class="text-sm font-medium text-brand-black hover:text-brand-red transition-colors">Partners</a>
+                    <a href="#contact" class="bg-brand-red text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-red-700 transition-all hover:scale-105 border-2 border-brand-navy">Get Quote</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-2xl text-brand-black" id="menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full bg-white border-b-2 border-brand-navy p-6 md:hidden">
+            <div class="flex flex-col space-y-4">
+                <a href="#about" class="text-lg font-medium text-brand-black hover:text-brand-red transition-colors">About</a>
+                <a href="#services" class="text-lg font-medium text-brand-black hover:text-brand-red transition-colors">Services</a>
+                <a href="https://seamsoftlabs.com" target="_blank" rel="noopener noreferrer" class="text-lg font-medium text-brand-black hover:text-brand-red transition-colors">Solutions</a>
+                <a href="#partners" class="text-lg font-medium text-brand-black hover:text-brand-red transition-colors">Partners</a>
+                <a href="#contact" class="bg-brand-red text-white text-center py-3 rounded-xl font-bold border-2 border-brand-navy">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-white">
+        <!-- Geometric Background Elements -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-brand-navy geometric-shape-2 opacity-10 -mr-20 -mt-20"></div>
+        <div class="absolute bottom-0 left-0 w-48 h-48 bg-brand-red geometric-shape-3 opacity-10 -ml-20 -mb-20"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <div class="year-badge inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-pulse-red absolute inline-flex h-full w-full rounded-full bg-brand-red"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-red"></span>
+                        </span>
+                        <span class="text-xs font-bold uppercase tracking-wider">ESTABLISHED 2023</span>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h3 class="text-lg font-semibold text-brand-red uppercase tracking-wider mb-2">COMPANY PROFILE</h3>
+                        <h1 class="text-5xl md:text-6xl lg:text-7xl font-display font-bold tracking-tighter leading-[1.1] mb-6 text-brand-black">
+                            Innovating<br>
+                            <span class="text-gradient">IT & Software</span><br>
+                            <span class="text-gradient-red">Solutions</span>
+                        </h1>
+                    </div>
+                    
+                    <p class="text-xl text-gray-700 mb-12 font-light leading-relaxed">
+                        Strategic technology partnerships delivering cutting-edge IT infrastructure, security, and software solutions for modern businesses.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" 
+                                class="w-full sm:w-auto px-8 py-4 bg-brand-red text-white rounded-full font-bold text-lg hover:bg-red-700 transition-all hover:-translate-y-1 border-2 border-brand-navy shadow-lg">
+                            Get Your IT Solution
+                        </button>
+                        <button onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})" 
+                                class="w-full sm:w-auto px-8 py-4 bg-white text-brand-navy border-2 border-brand-navy rounded-full font-bold text-lg hover:bg-brand-navy hover:text-white transition-all hover:-translate-y-1">
+                            Explore Services
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Hero Image with Geometric Overlay -->
+                <div class="relative" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="relative rounded-3xl overflow-hidden border-4 border-brand-navy">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                             alt="IT Infrastructure Solutions" 
+                             class="w-full h-[500px] object-cover img-hover">
+                        <!-- Red Geometric Overlay -->
+                        <div class="absolute top-4 right-4 w-20 h-20 bg-brand-red geometric-shape flex items-center justify-center">
+                            <div class="text-white text-2xl font-bold">G</div>
+                        </div>
+                        <!-- Navy Blue Stats Box -->
+                        <div class="absolute -bottom-6 -left-6 navy-box p-6 rounded-2xl shadow-xl">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold">50+</div>
+                                <div class="text-sm">Successful Deployments</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNER TICKER -->
+    <div class="py-8 bg-brand-light border-y-2 border-brand-navy overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <p class="text-center text-brand-navy font-bold mb-6 text-sm uppercase tracking-wider">Trusted by Global Technology Leaders</p>
+            <div class="flex animate-scroll w-max gap-16 items-center">
+                <!-- Partner Logos -->
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-server text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">HPE</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fab fa-microsoft text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">Microsoft</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-laptop text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">Dell</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-network-wired text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">Cisco</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-shield-alt text-4xl text-brand-red mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">Kaspersky</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-bolt text-4xl text-brand-red mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">APC</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-desktop text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">Lenovo</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-desktop text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">Sophos</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-print text-4xl text-brand-red mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">HP Inc.</span>
+                </div>
+                <!-- Duplicate Set -->
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fas fa-server text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">HPE</span>
+                </div>
+                <div class="flex flex-col items-center partner-logo">
+                    <i class="fab fa-microsoft text-4xl text-brand-navy mb-2"></i>
+                    <span class="text-xs font-bold text-brand-navy">Microsoft</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COMPANY PROFILE -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-header text-4xl md:text-5xl font-display font-bold tracking-tight text-brand-black mb-4">
+                    Company <span class="text-gradient">Profile</span>
+                </h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+                    GoKeenn LTD is a premier IT solutions provider established in 2023, delivering comprehensive technology infrastructure and software solutions.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <div class="space-y-6 text-gray-700">
+                        <p class="text-lg leading-relaxed">
+                            We bridge the gap between cutting-edge technology and practical business applications, ensuring our clients receive robust, scalable, and secure IT solutions that drive growth and efficiency.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="bento-card p-6 rounded-2xl">
+                                <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center mb-4">
+                                    <i class="fas fa-check text-xl"></i>
+                                </div>
+                                <h4 class="font-bold text-brand-navy mb-2">Expert Team</h4>
+                                <p class="text-sm text-gray-600">Certified IT Professionals</p>
+                            </div>
+                            <div class="bento-card p-6 rounded-2xl">
+                                <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center mb-4">
+                                    <i class="fas fa-globe text-xl"></i>
+                                </div>
+                                <h4 class="font-bold text-brand-navy mb-2">Global Reach</h4>
+                                <p class="text-sm text-gray-600">Worldwide Support Network</p>
+                            </div>
+                        </div>
+                        <!-- Red Accent Box -->
+                        <div class="red-accent p-6 rounded-2xl mt-8">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-bolt text-2xl"></i>
+                                <div>
+                                    <h4 class="font-bold">Fast Deployment</h4>
+                                    <p class="text-sm opacity-90">Rapid implementation of IT solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Profile Image Grid -->
+                <div class="relative" data-aos="fade-left">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="rounded-2xl overflow-hidden border-2 border-brand-navy">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                     alt="IT Consultation"
+                                     loading="lazy"
+                                     class="w-full h-48 object-cover img-hover">
+                            </div>
+                            <div class="rounded-2xl overflow-hidden border-2 border-brand-red">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                     alt="Network Infrastructure"
+                                     loading="lazy"
+                                     class="w-full h-48 object-cover img-hover">
+                            </div>
+                        </div>
+                        <div class="space-y-4 mt-8">
+                            <div class="rounded-2xl overflow-hidden border-2 border-brand-navy">
+                                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                     alt="Data Center"
+                                     loading="lazy"
+                                     class="w-full h-48 object-cover img-hover">
+                            </div>
+                            <div class="rounded-2xl overflow-hidden border-2 border-brand-red">
+                                <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                     alt="Security Solutions"
+                                     loading="lazy"
+                                     class="w-full h-48 object-cover img-hover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-header text-4xl md:text-5xl font-display font-bold tracking-tight text-brand-black mb-4">
+                    Our <span class="text-gradient-red">Services</span>
+                </h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+                    Comprehensive IT solutions tailored to your business needs
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Sales & Rental -->
+                <div class="bento-card p-8 rounded-3xl relative overflow-hidden group" data-aos="fade-up">
+                    <div class="relative z-10">
+                        <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center text-xl mb-6 group-hover:text-white">
+                            <i class="fa-solid fa-computer"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-brand-navy">IT Solutions Sales & Rental</h3>
+                        <p class="text-gray-600 mb-6">Complete hardware and software solutions with flexible rental options.</p>
+                        <div class="rounded-xl overflow-hidden mb-4 border-2 border-brand-navy">
+                            <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                 alt="IT Equipment Sales"
+                                 loading="lazy"
+                                 class="w-full h-40 object-cover img-hover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infrastructure Deployment -->
+                <div class="bento-card p-8 rounded-3xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center text-xl mb-6 group-hover:text-white">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-brand-navy">Infrastructure Deployment</h3>
+                    <p class="text-gray-600 mb-6">Complete IT infrastructure setup and configuration.</p>
+                    <div class="rounded-xl overflow-hidden border-2 border-brand-navy">
+                        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                             alt="Data Center Infrastructure"
+                             loading="lazy"
+                             class="w-full h-40 object-cover img-hover">
+                    </div>
+                </div>
+
+                <!-- Consultancy & Training -->
+                <div class="bento-card p-8 rounded-3xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center text-xl mb-6 group-hover:text-white">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-brand-navy">Consultancy & Training</h3>
+                    <p class="text-gray-600 mb-6">Expert IT consulting and staff training programs.</p>
+                    <div class="rounded-xl overflow-hidden border-2 border-brand-navy">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                             alt="IT Training Session"
+                             loading="lazy"
+                             class="w-full h-40 object-cover img-hover">
+                    </div>
+                </div>
+
+                <!-- Security Solutions -->
+                <div class="bento-card p-8 rounded-3xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center text-xl mb-6 group-hover:text-white">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-brand-navy">Security & Surveillance</h3>
+                    <p class="text-gray-600 mb-6">Cybersecurity and physical surveillance systems.</p>
+                    <div class="rounded-xl overflow-hidden border-2 border-brand-red">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                             alt="Security Systems"
+                             loading="lazy"
+                             class="w-full h-40 object-cover img-hover">
+                    </div>
+                </div>
+
+                <!-- Software Deployment -->
+                <a href="https://seamsoftlabs.com" target="_blank" class="block">
+                    <div class="bento-card p-8 rounded-3xl relative overflow-hidden group cursor-pointer" data-aos="fade-up" data-aos-delay="400">
+                        <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center text-xl mb-6 group-hover:text-white">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-brand-navy">Software Deployment</h3>
+                        <p class="text-gray-600 mb-6">Custom and enterprise software implementation.</p>
+                        <div class="rounded-xl overflow-hidden border-2 border-brand-navy">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                 alt="Software Development"
+                                 loading="lazy"
+                                 class="w-full h-40 object-cover img-hover">
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Networking Solutions -->
+                <div class="bento-card p-8 rounded-3xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-12 h-12 service-icon rounded-xl flex items-center justify-center text-xl mb-6 group-hover:text-white">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-brand-navy">Networking & Management</h3>
+                    <p class="text-gray-600 mb-6">Complete network design and management solutions.</p>
+                    <div class="rounded-xl overflow-hidden border-2 border-brand-navy">
+                        <img src="https://images.unsplash.com/photo-1590650516494-0c8e4a4dd67e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                             alt="Network Management"
+                             loading="lazy"
+                             class="w-full h-40 object-cover img-hover">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STRATEGIC PARTNERS -->
+    <section id="partners" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-header text-4xl md:text-5xl font-display font-bold tracking-tight text-brand-black mb-4">
+                    Strategic <span class="text-gradient">Partners</span>
+                </h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+                    We collaborate with world-renowned manufacturers to deliver cutting-edge technology solutions.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- HP Inc -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in">
+                    <div class="w-20 h-20 bg-red-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-red">
+                        <i class="fas fa-print text-4xl text-brand-red"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">HP Inc.</h4>
+                    <p class="text-gray-600 text-sm text-center">Printing & Personal Systems</p>
+                </div>
+
+                <!-- HPE -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-slate-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-navy">
+                        <i class="fas fa-server text-4xl text-brand-navy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">HPE</h4>
+                    <p class="text-gray-600 text-sm text-center">Enterprise Servers & Storage</p>
+                </div>
+
+                <!-- Microsoft -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-blue-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-navy">
+                        <i class="fab fa-microsoft text-4xl text-brand-navy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">Microsoft</h4>
+                    <p class="text-gray-600 text-sm text-center">Software & Cloud Solutions</p>
+                </div>
+
+                <!-- Cisco -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-blue-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-navy">
+                        <i class="fas fa-network-wired text-4xl text-brand-navy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">Cisco</h4>
+                    <p class="text-gray-600 text-sm text-center">Networking & Security</p>
+                </div>
+
+                <!-- Dell -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="w-20 h-20 bg-blue-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-navy">
+                        <i class="fas fa-laptop text-4xl text-brand-navy"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">Dell</h4>
+                    <p class="text-gray-600 text-sm text-center">Computers & Infrastructure</p>
+                </div>
+
+                <!-- Lenovo -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="w-20 h-20 bg-red-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-red">
+                        <i class="fas fa-desktop text-4xl text-brand-red"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">Lenovo</h4>
+                    <p class="text-gray-600 text-sm text-center">PCs & Workstations</p>
+                </div>
+
+                <!-- APC -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="w-20 h-20 bg-red-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-red">
+                        <i class="fas fa-bolt text-4xl text-brand-red"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">APC</h4>
+                    <p class="text-gray-600 text-sm text-center">Power Protection</p>
+                </div>
+
+                <!-- Kaspersky -->
+                <div class="bento-card p-6 rounded-2xl hover:shadow-lg transition-all" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="w-20 h-20 bg-red-50 rounded-2xl flex items-center justify-center mb-4 border-2 border-brand-red">
+                        <i class="fas fa-shield-alt text-4xl text-brand-red"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-navy">Sophos</h4>
+                    <p class="text-gray-600 text-sm text-center">Cybersecurity Solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact" class="py-24 bg-brand-light">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+            <div class="bento-card bg-white rounded-3xl p-8 md:p-12 shadow-xl">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-display font-bold mb-2 text-brand-navy">Get Your IT Solution</h2>
+                    <p class="text-gray-600">Request a consultation or quote for your IT needs.</p>
+                </div>
+
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Service Needed</label>
+                            <select id="service" name="service" class="w-full p-4 bg-white border-2 border-brand-navy rounded-xl focus:outline-none focus:border-brand-red transition-colors">
+                                <option value="">Select a service</option>
+                                <option value="IT Sales & Rental">IT Sales & Rental</option>
+                                <option value="Infrastructure Deployment">Infrastructure Deployment</option>
+                                <option value="IT Consultancy & Training">IT Consultancy & Training</option>
+                                <option value="Security & Surveillance">Security & Surveillance</option>
+                                <option value="Software Deployment">Software Deployment</option>
+                                <option value="Networking Solutions">Networking Solutions</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Budget Range</label>
+                            <select id="budget" name="budget" class="w-full p-4 bg-white border-2 border-brand-navy rounded-xl focus:outline-none focus:border-brand-red transition-colors">
+                                <option value="">Select budget</option>
+                                <option value="Under $2,000">Under $2,000</option>
+                                <option value="$2,000 - $5,000">$2,000 - $5,000</option>
+                                <option value="$5,000 - $100,000">$5,000 - $10,000</option>
+                                <option value="Over $10,000">Over $10,000</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" id="fullname" name="fullname" placeholder="Full Name" class="w-full p-4 bg-white border-2 border-brand-navy rounded-xl focus:outline-none focus:border-brand-red transition-colors">
+                        <input type="email" id="email" name="email" placeholder="Email Address" class="w-full p-4 bg-white border-2 border-brand-navy rounded-xl focus:outline-none focus:border-brand-red transition-colors">
+                    </div>
+
+                    <input type="text" id="company" name="company" placeholder="Company Name" class="w-full p-4 bg-white border-2 border-brand-navy rounded-xl focus:outline-none focus:border-brand-red transition-colors">
+
+                    <textarea rows="4" id="details" name="details" placeholder="Project Details & Requirements" class="w-full p-4 bg-white border-2 border-brand-navy rounded-xl focus:outline-none focus:border-brand-red transition-colors"></textarea>
+
+                    <button type="button" class="w-full py-4 bg-brand-red text-white font-bold rounded-xl hover:bg-red-700 transition-colors border-2 border-brand-navy shadow-lg">Request Quote</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-navy text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start mb-16">
+                <div class="mb-10 md:mb-0">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 brand-logo-red geometric-shape flex items-center justify-center font-display text-2xl">G</div>
+                        <div class="flex flex-col">
+                            <span class="font-display font-bold text-3xl text-white">GoKeenn</span>
+                            <span class="text-sm text-brand-red -mt-1 font-bold">LTD</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 max-w-xs mt-4">Innovating IT & Software Solutions since 2023.</p>
+                    <div class="flex gap-4 mt-6">
+                        <a href="https://www.linkedin.com/company/gokeenn-ltd/" class="w-10 h-10 bg-brand-red rounded-full flex items-center justify-center hover:bg-red-700 transition-colors border-2 border-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@gokeennofficial?_r=1&_t=ZM-926NhqSNd6p" class="w-10 h-10 bg-brand-red rounded-full flex items-center justify-center hover:bg-red-700 transition-colors border-2 border-white">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.instagram.com/gokeenn_official?igsh=MW44MWFraGc2OGd4&utm_source=qr" class="w-10 h-10 bg-brand-red rounded-full flex items-center justify-center hover:bg-red-700 transition-colors border-2 border-white">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-12 text-sm text-gray-300">
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Services</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#services" class="hover:text-brand-red transition-colors">IT Sales & Rental</a></li>
+                            <li><a href="#services" class="hover:text-brand-red transition-colors">Infrastructure</a></li>
+                            <li><a href="#services" class="hover:text-brand-red transition-colors">Security Solutions</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#about" class="hover:text-brand-red transition-colors">About Us</a></li>
+                            <li><a href="#partners" class="hover:text-brand-red transition-colors">Partners</a></li>
+                            <li><a href="#contact" class="hover:text-brand-red transition-colors">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Contact</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-xs"></i> <span>+233 55 155 5155</span></li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-xs"></i> <span>gokeennltd@gmail.com</span></li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-xs"></i> <span>Global Headquarters</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-400">
+                <div class="flex flex-col gap-2 items-center md:items-start">
+                    <p>&copy; 2025 GoKeenn LTD. All rights reserved.</p>
+                    <p>Powered by <a href="https://seamsoftlabs.com" target="_blank" rel="noopener noreferrer" class="text-brand-red hover:underline font-semibold">Seamsoft</a></p>
+                </div>
+                <div class="flex gap-4">
+                    <a href="privacy-policy.html" class="hover:text-brand-red transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-brand-red transition-colors">Terms of Service</a>
+                    <a href="cookie-policy.html" class="hover:text-brand-red transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE CHATBOT -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <!-- Chat Window -->
+        <div id="chat-window" class="hidden mb-4 w-80 bg-white rounded-2xl shadow-2xl border-2 border-brand-navy flex flex-col overflow-hidden transition-all transform origin-bottom-right">
+            <div class="bg-brand-red text-white p-4 flex justify-between items-center border-b-2 border-brand-navy">
+                <span class="font-bold text-sm">GoKeenn IT Support</span>
+                <button onclick="toggleChat()" class="text-white hover:opacity-80"><i class="fa-solid fa-times"></i></button>
+            </div>
+            <div id="chat-messages" class="p-4 h-64 overflow-y-auto bg-white text-sm space-y-3">
+                <div class="bg-brand-light border-2 border-brand-navy p-3 rounded-xl rounded-tl-none shadow-sm text-gray-700">
+                    Hello! How can I assist you with your IT solutions today?
+                </div>
+                <div class="flex flex-col gap-2 mt-3">
+                    <button onclick="sendQuickMessage('I need a quote')" class="bg-white border-2 border-brand-navy text-brand-navy px-4 py-2 rounded-lg text-xs font-semibold hover:bg-brand-navy hover:text-white transition-colors">
+                        💼 Get a Quote
+                    </button>
+                    <button onclick="sendQuickMessage('Tell me about your services')" class="bg-white border-2 border-brand-navy text-brand-navy px-4 py-2 rounded-lg text-xs font-semibold hover:bg-brand-navy hover:text-white transition-colors">
+                        📋 Our Services
+                    </button>
+                    <button onclick="contactWhatsApp()" class="bg-brand-red border-2 border-brand-navy text-white px-4 py-2 rounded-lg text-xs font-semibold hover:bg-red-700 transition-colors">
+                        📱 Chat on WhatsApp
+                    </button>
+                    <button onclick="callUs()" class="bg-white border-2 border-brand-red text-brand-red px-4 py-2 rounded-lg text-xs font-semibold hover:bg-brand-red hover:text-white transition-colors">
+                        📞 Call Us Now
+                    </button>
+                    <button onclick="emailUs()" class="bg-white border-2 border-brand-navy text-brand-navy px-4 py-2 rounded-lg text-xs font-semibold hover:bg-brand-navy hover:text-white transition-colors">
+                        ✉️ Email Us
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Trigger -->
+        <button onclick="toggleChat()" class="w-14 h-14 bg-brand-red text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform border-2 border-brand-navy">
+            <i class="fa-solid fa-headset"></i>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50, duration: 800 });
+
+        // Mobile Menu
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Chat Toggle
+        function toggleChat() {
+            document.getElementById('chat-window').classList.toggle('hidden');
+        }
+
+        // Chatbot Functions
+        function sendQuickMessage(message) {
+            const chatMessages = document.getElementById('chat-messages');
+            const userMessage = document.createElement('div');
+            userMessage.className = 'bg-brand-navy text-white p-3 rounded-xl rounded-tr-none shadow-sm ml-auto max-w-[80%]';
+            userMessage.textContent = message;
+            chatMessages.appendChild(userMessage);
+
+            // Auto-scroll to bottom
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            // Show response after short delay
+            setTimeout(() => {
+                const botResponse = document.createElement('div');
+                botResponse.className = 'bg-brand-light border-2 border-brand-navy p-3 rounded-xl rounded-tl-none shadow-sm text-gray-700';
+
+                if (message.includes('quote')) {
+                    botResponse.textContent = 'Great! Please fill out our contact form below or click "Chat on WhatsApp" to get a personalized quote.';
+                } else if (message.includes('services')) {
+                    botResponse.textContent = 'We offer IT Sales & Rental, Infrastructure Deployment, Security Solutions, Software Deployment, and more. Check out our Services section above!';
+                } else {
+                    botResponse.textContent = 'Thank you for your message! Our team will get back to you shortly. You can also reach us directly via WhatsApp, phone, or email.';
+                }
+
+                chatMessages.appendChild(botResponse);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }, 1000);
+        }
+
+        function contactWhatsApp() {
+            const message = encodeURIComponent('Hello! I would like to inquire about your IT solutions.');
+            window.open(`https://wa.me/233551555155?text=${message}`, '_blank');
+        }
+
+        function callUs() {
+            window.location.href = 'tel:+233244898233';
+        }
+
+        function emailUs() {
+            window.location.href = 'mailto:gokeenltd@gmail.com?subject=IT Solution Inquiry';
+        }
+
+        // Close mobile menu when clicking links
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+        });
+
+        // Form submission - Send to WhatsApp
+        document.querySelector('#contact-form button').addEventListener('click', function(e) {
+            e.preventDefault();
+
+            // Get form values
+            const fullname = document.getElementById('fullname').value;
+            const email = document.getElementById('email').value;
+            const company = document.getElementById('company').value;
+            const service = document.getElementById('service').value;
+            const budget = document.getElementById('budget').value;
+            const details = document.getElementById('details').value;
+
+            // Validate required fields
+            if (!fullname || !email || !service) {
+                alert('Please fill in your name, email address, and select a service.');
+                return;
+            }
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+
+            // Create WhatsApp message
+            let message = `*New IT Solution Inquiry*\n\n`;
+            message += `*Name:* ${fullname}\n`;
+            message += `*Email:* ${email}\n`;
+            if (company) message += `*Company:* ${company}\n`;
+            if (service) message += `*Service Needed:* ${service}\n`;
+            if (budget) message += `*Budget Range:* ${budget}\n`;
+            if (details) message += `*Project Details:*\n${details}\n`;
+
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(message);
+
+            // Determine WhatsApp number based on service selection
+            let whatsappNumber;
+            if (service === 'Software Deployment') {
+                whatsappNumber = '233559380953'; // Software Deployment number
+            } else {
+                whatsappNumber = '233551555155'; // Default number for other services
+            }
+
+            // Create WhatsApp URL
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+            // Open WhatsApp
+            window.open(whatsappURL, '_blank');
+
+            // Reset form after short delay
+            setTimeout(() => {
+                document.querySelector('#contact-form').reset();
+            }, 500);
+        });
+    </script>
+</body>
+</html>
